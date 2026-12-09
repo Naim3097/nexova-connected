@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexova at Connected Event | Scan to register</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="qr-page">
+
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <span class="brand">
+        <img src="assets/nexova-logo.png" width="720" height="111" alt="Nexova">
+      </span>
+      <span class="event">Connected Event</span>
+    </div>
+  </header>
+
+  <main class="qr-main container">
+    <div class="qr-copy">
+      <p class="eyebrow">Connected Event · Today only</p>
+      <h1>Register today.<br>Get <span class="accent">RM500</span> ads budget free.</h1>
+      <p class="lede">Nexova Scale, RM750/month. Scan the code and fill in the form.</p>
+    </div>
+
+    <div class="qr-card">
+      <div class="qr-code" id="qr" role="img" aria-label="QR code that opens the Nexova registration page"></div>
+      <p class="qr-scan">Scan to register</p>
+      <a class="qr-url" id="qr-url"></a>
+      <p class="setup-note" id="setup-note" hidden>Preview only. This code points to a local address that phones cannot open. Set landingUrl in assets/config.js to the live page.</p>
+    </div>
+  </main>
+
+  <script src="assets/config.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+  <script src="assets/qr.js"></script>
+</body>
+</html>
