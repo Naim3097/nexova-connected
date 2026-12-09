@@ -1,5 +1,5 @@
 /**
- * Nexova · Connected Event — saves each registration as a row in this Google Sheet.
+ * Nexova · Connectd Event — saves each registration as a row in this Google Sheet.
  *
  * Setup (once, about 3 minutes):
  *   1. Create a new Google Sheet (sheets.new).
@@ -55,7 +55,7 @@ function buildRow_(data) {
 
   return [
     new Date(), text_(name), text_(business), text_(phone), text_(email),
-    'Scale (RM750/month)', 'Free RM500 ads budget', 'Connected Event', text_(source)
+    'Scale (RM750/month)', 'Free RM500 ads budget', 'Connectd Event', text_(source)
   ];
 }
 
