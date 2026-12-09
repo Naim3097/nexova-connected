@@ -3,3 +3,5 @@
 
 # Source artwork kept on disk; the site uses the files in assets/
 /*.jpeg
+.vercel
+.env*
